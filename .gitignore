@@ -1,0 +1,11 @@
+node_modules/
+# Cursor Agent Skills（公開時はリポジトリに含めない。cc-sdd で Kiro 系は再生成可能）
+.cursor/skills/
+.cursor/skills-pre-cc-sdd-backup/
+dist/
+*.log
+.env
+.env.*
+playwright-report/
+test-results/
+.DS_Store
