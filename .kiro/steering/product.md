@@ -14,6 +14,5 @@
 
 ## 参照
 
-- ドラフト（上流メモ）: [求人文化分析・意思決定支援ツール 要件定義（MVP）.md](../../求人文化分析・意思決定支援ツール 要件定義（MVP）.md)
 - ニーズ・インサイト（マーケ）: [docs/marketing/needs-and-insights.md](../../docs/marketing/needs-and-insights.md)
 - 正式な機能要件（cc-sdd spec）: [.kiro/specs/job-culture-mvp/requirements.md](../specs/job-culture-mvp/requirements.md)

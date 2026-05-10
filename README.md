@@ -28,4 +28,4 @@ npx cc-sdd@latest --cursor-skills --lang ja
 ## 参照
 
 - `AGENTS.md` — エージェント向けのプロジェクト指針（cc-sdd）
-- `求人文化分析・意思決定支援ツール 要件定義（MVP）.md` — MVP 要件の全体像
+- `.kiro/specs/job-culture-mvp/requirements.md` — MVP 機能要件・受入・境界の正
